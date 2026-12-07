@@ -4,7 +4,7 @@
 
 ### Backend, Security & AI Systems Engineer | AppSec & Distributed Systems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-winston)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-amartey-winston-2935b8386/)
 [![Email](https://img.shields.io/badge/Email-D14836.svg?logo=gmail&logoColor=white)](mailto:kelvinamarteywinston@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Accra%2C%20Ghana-blue.svg)](https://github.com/Drizzy-ul)
 [![Timezone](https://img.shields.io/badge/Timezone-UTC%2B0%20%2F%20GMT-orange.svg)](https://github.com/Drizzy-ul)
@@ -128,5 +128,5 @@
 ### 📬 Connect With Me
 
 - **Email**: [kelvinamarteywinston@gmail.com](mailto:kelvinamarteywinston@gmail.com)
-- **LinkedIn**: [Kelvin Amartey Winston](https://www.linkedin.com/in/kelvin-winston)
+- **LinkedIn**: [Kelvin Amartey Winston](https://www.linkedin.com/in/kelvin-amartey-winston-2935b8386/)
 - **Location**: Accra, Ghana (UTC+0 / GMT • Available for remote roles worldwide)
