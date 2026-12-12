@@ -2,29 +2,41 @@
 
 # Hi, I am Kelvin Amartey Winston 👋
 
-### Backend, Security & AI Systems Engineer | AppSec & Distributed Systems
+### Cyber & AI Risk Analyst | GRC & Security Engineering • AI Governance • Cloud & API Security
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-amartey-winston-2935b8386/)
 [![Email](https://img.shields.io/badge/Email-D14836.svg?logo=gmail&logoColor=white)](mailto:kelvinamarteywinston@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Accra%2C%20Ghana-blue.svg)](https://github.com/Drizzy-ul)
 [![Timezone](https://img.shields.io/badge/Timezone-UTC%2B0%20%2F%20GMT-orange.svg)](https://github.com/Drizzy-ul)
-[![Status](https://img.shields.io/badge/Availability-Open%20to%20Remote%20Roles-brightgreen.svg)](mailto:kelvinamarteywinston@gmail.com)
+[![Status](https://img.shields.io/badge/Availability-Open%20to%20Global%20Remote-brightgreen.svg)](mailto:kelvinamarteywinston@gmail.com)
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B%20Track-red.svg?logo=comptia&logoColor=white)](https://github.com/Drizzy-ul)
 
 <p align="center">
-  Backend software engineer with a cybersecurity foundation. I specialize in building <b>resilient distributed systems</b>, <b>autonomous AI threat-triage agents</b>, and <b>cryptographically sound zero-trust architectures</b>.
+  <b>Cyber &amp; AI Risk Analyst</b> and <b>Security Engineer</b> with 1 year of hands-on GRC, risk assessment, and cloud compliance experience at the <b>National Information Technology Agency (NITA)</b>. I bridge <b>governance frameworks</b> (NIST AI RMF, ISO/IEC 27001, SOC 2 Type II, OWASP Top 10 for LLMs, EU AI Act) with hands-on <b>Python/FastAPI security engineering</b>, financial ledger integrity, and zero-trust IAM architectures.
 </p>
 
 </div>
 
 ---
 
-### 💼 Technical Expertise
+### 🌐 Live Deployments (Interactive Demos)
 
-- **AI & LLM Systems**: Autonomous tool-calling agents (`LangChain 0.3`), Model Context Protocol integrations (`FastMCP 2.0`), local offline vector search & RAG (`ChromaDB`, `sentence-transformers`), session memory (`ConversationBufferMemory`), OWASP LLM Top-10 guardrails.
-- **Backend Engineering**: Async Python (`FastAPI`, `Starlette`), RESTful API architecture, pessimistic concurrency locking (`SELECT FOR UPDATE`), double-entry financial ledger invariants, task queues (`Celery`), distributed caching (`Redis`).
+| Application | Live URL | Interactive API Docs | Focus |
+| :--- | :--- | :--- | :--- |
+| **FinTech Multi-Currency Ledger** | [Live Dashboard](https://fintech-multicurrency-ledger.onrender.com) | [Swagger UI](https://fintech-multicurrency-ledger.onrender.com/docs) | Double-entry invariants, ACID concurrency, `/ledger/audit` |
+| **SecureAuth Zero-Trust IAM API** | [Live Console](https://secure-auth-api-r4ro.onrender.com) | [Swagger UI](https://secure-auth-api-r4ro.onrender.com/api/v1/docs) | Granular RBAC, PyJWT rotation, RFC 6238 TOTP MFA, audit trails |
+
+> *Hosted on Render's free tier — first request after idle may take ~30 seconds to wake.*
+
+---
+
+### 💼 Core Expertise
+
+- **Cyber & AI Governance (GRC)**: ISO/IEC 27001 compliance testing, SOC 2 Type II control testing, NIST CSF, CIS Benchmarks, Third-Party Vendor Risk Management (TPRM), NIST AI RMF 1.0, OWASP Top 10 for LLMs, and EU AI Act readiness.
+- **AI & LLM Security Systems**: Autonomous tool-calling agents (`LangChain 0.3`), Model Context Protocol integrations (`FastMCP 2.0`), local offline vector search & RAG (`ChromaDB`, `sentence-transformers`), prompt-injection defense & PII scrubbing.
+- **Backend & Fintech Security Engineering**: Async Python (`FastAPI`, `Starlette`), RESTful API architecture, pessimistic concurrency locking (`SELECT FOR UPDATE`), double-entry financial ledger invariants, task queues (`Celery`), distributed caching (`Redis`).
 - **Application & Network Security**: OWASP Top 10 mitigation, MITRE ATT&CK mapping, RFC 6238 TOTP MFA, RBAC route guards, sliding-window rate limiting, intrusion detection systems (IDS), OS-level firewall automation (`iptables`, `ufw`, `netsh`).
-- **DevSecOps & Cloud**: Docker containerization, Docker Compose orchestration, automated CI/CD pipelines (`GitHub Actions`), Linux system administration, structured audit logging.
+- **DevSecOps & Cloud**: Docker containerization, Docker Compose orchestration, automated CI/CD pipelines (`GitHub Actions`), Linux administration, structured immutable audit logging.
 
 ---
 
@@ -34,6 +46,7 @@
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
+| **GRC & AI Governance** | `ISO/IEC 27001`, `SOC 2 Type II`, `NIST AI RMF 1.0`, `NIST CSF`, `CIS Benchmarks`, `OWASP Top 10 for LLMs`, `EU AI Act`, `TPRM` |
 | **Languages** | `Python 3.10+`, `SQL`, `Bash / Shell` |
 | **AI & LLM Tools** | `LangChain 0.3`, `FastMCP 2.0`, `ChromaDB`, `sentence-transformers`, `OpenAI API`, `OWASP LLM Guardrails` |
 | **Frameworks & Libs** | `FastAPI`, `Pydantic v2`, `SQLAlchemy 2.0 (Async)`, `Celery`, `ReportLab`, `Paramiko` |
@@ -73,6 +86,8 @@
 - `Python (stdlib)` · `iptables` · `ufw` · `netsh` · `GitHub Actions CI` · `MIT License`
 
 #### 3. [FinTech Multi-Currency Ledger](https://github.com/Drizzy-ul/fintech-multicurrency-ledger) — Production-Grade Double-Entry System
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7.svg?logo=render&logoColor=white)](https://fintech-multicurrency-ledger.onrender.com)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://fintech-multicurrency-ledger.onrender.com/docs)
 [![CI Status](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/blob/main/LICENSE)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?logo=fastapi&logoColor=white)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger)
@@ -98,6 +113,8 @@
 - `Python` · `FastAPI` · `Paramiko` · `GeoIP` · `WebSockets` · `pytest`
 
 #### 5. [SecureAuth Backend API](https://github.com/Drizzy-ul/secure-auth-api) — Enterprise Auth & Authorization Engine
+[![Live Console](https://img.shields.io/badge/Live%20Console-Render-46E3B7.svg?logo=render&logoColor=white)](https://secure-auth-api-r4ro.onrender.com)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://secure-auth-api-r4ro.onrender.com/api/v1/docs)
 [![CI Status](https://github.com/Drizzy-ul/secure-auth-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/secure-auth-api/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/secure-auth-api/blob/main/LICENSE)
 [![OWASP](https://img.shields.io/badge/OWASP-Top%2010-orange.svg)](https://github.com/Drizzy-ul/secure-auth-api)
