@@ -60,7 +60,7 @@
 
 ### 🚀 Featured Engineering Projects
 
-#### 1. [HoneyGuard MCP Agent](https://github.com/Drizzy-ul/honeyguard-mcp-agent) — AI Threat-Triage System with FastMCP, LangChain & ChromaDB RAG
+#### 1. [HoneyGuard MCP Agent](https://github.com/Drizzy-ul/honeyguard-mcp-agent): AI Threat-Triage System with FastMCP, LangChain & ChromaDB RAG
 [![CI](https://github.com/Drizzy-ul/honeyguard-mcp-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/honeyguard-mcp-agent/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/honeyguard-mcp-agent/blob/main/LICENSE)
 [![FastMCP](https://img.shields.io/badge/FastMCP-2.0-22c55e)](https://github.com/Drizzy-ul/honeyguard-mcp-agent)
@@ -73,7 +73,7 @@
 - **OWASP LLM Top-10 Guardrails**: Enforces input prompt-injection detection (LLM01), output sanitisation (LLM02), PII scrubbing (LLM06), and strict Human-in-the-Loop (HITL) gates on firewall commands.
 - `FastMCP 2.0` · `LangChain 0.3` · `ChromaDB` · `sentence-transformers` · `Pydantic v2` · `pytest` · `GitHub Actions CI`
 
-#### 2. [LogSentinel](https://github.com/Drizzy-ul/log-sentinel) — Autonomous Real-Time Log IDS & Active Firewall Daemon
+#### 2. [LogSentinel](https://github.com/Drizzy-ul/log-sentinel): Autonomous Real-Time Log IDS & Active Firewall Daemon
 [![CI Status](https://github.com/Drizzy-ul/log-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/log-sentinel/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/log-sentinel/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B%20(Zero%20Deps)-blue.svg?logo=python&logoColor=white)](https://github.com/Drizzy-ul/log-sentinel)
@@ -85,7 +85,7 @@
 - **Cross-Platform CI**: Automated cross-platform test matrix across Ubuntu, Windows, and macOS with 100% test pass rates.
 - `Python (stdlib)` · `iptables` · `ufw` · `netsh` · `GitHub Actions CI` · `MIT License`
 
-#### 3. [FinTech Multi-Currency Ledger](https://github.com/Drizzy-ul/fintech-multicurrency-ledger) — Production-Grade Double-Entry System
+#### 3. [FinTech Multi-Currency Ledger](https://github.com/Drizzy-ul/fintech-multicurrency-ledger): Production-Grade Double-Entry System
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://multicurrency-ledger.vercel.app)
 [![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://multicurrency-ledger.vercel.app/docs)
 [![CI Status](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions)
@@ -100,7 +100,7 @@
 - **Asynchronous Statement Worker**: Celery task queue compiling branded, bank-grade PDF transaction statements via ReportLab.
 - `FastAPI` · `PostgreSQL` · `Redis` · `Celery` · `ReportLab` · `Docker Compose` · `pytest`
 
-#### 4. [HoneyGuard](https://github.com/Drizzy-ul/honeyguard) — Multi-Service Honeypot & SOC Telemetry Sentinel
+#### 4. [HoneyGuard](https://github.com/Drizzy-ul/honeyguard): Multi-Service Honeypot & SOC Telemetry Sentinel
 [![CI Status](https://github.com/Drizzy-ul/honeyguard/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/honeyguard/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/honeyguard/blob/main/LICENSE)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red.svg)](https://github.com/Drizzy-ul/honeyguard)
@@ -112,7 +112,7 @@
 - **Real-Time SOC Dashboard**: FastAPI WebSocket dashboard streaming live attack feeds with GeoIP location mapping and Discord/Slack webhook alerts.
 - `Python` · `FastAPI` · `Paramiko` · `GeoIP` · `WebSockets` · `pytest`
 
-#### 5. [SecureAuth Backend API](https://github.com/Drizzy-ul/secure-auth-api) — Enterprise Auth & Authorization Engine
+#### 5. [SecureAuth Backend API](https://github.com/Drizzy-ul/secure-auth-api): Enterprise Auth & Authorization Engine
 [![Live Console](https://img.shields.io/badge/Live%20Console-Vercel-000000.svg?logo=vercel&logoColor=white)](https://secureauth-iam.vercel.app)
 [![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://secureauth-iam.vercel.app/api/v1/docs)
 [![CI Status](https://github.com/Drizzy-ul/secure-auth-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/secure-auth-api/actions)
