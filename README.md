@@ -23,8 +23,8 @@
 
 | Application | Live URL | Interactive API Docs | Focus |
 | :--- | :--- | :--- | :--- |
-| **FinTech Multi-Currency Ledger** | [Live Dashboard](https://fintech-multicurrency-ledger.vercel.app) | [Swagger UI](https://fintech-multicurrency-ledger.vercel.app/docs) | Double-entry invariants, ACID concurrency, `/ledger/audit` |
-| **SecureAuth Zero-Trust IAM API** | [Live Console](https://secure-auth-api-wine.vercel.app) | [Swagger UI](https://secure-auth-api-wine.vercel.app/api/v1/docs) | Granular RBAC, PyJWT rotation, RFC 6238 TOTP MFA, audit trails |
+| **FinTech Multi-Currency Ledger** | [Live Dashboard](https://multicurrency-ledger.vercel.app) | [Swagger UI](https://multicurrency-ledger.vercel.app/docs) | Double-entry invariants, ACID concurrency, `/ledger/audit` |
+| **SecureAuth Zero-Trust IAM API** | [Live Console](https://secureauth-iam.vercel.app) | [Swagger UI](https://secureauth-iam.vercel.app/api/v1/docs) | Granular RBAC, PyJWT rotation, RFC 6238 TOTP MFA, audit trails |
 
 > *Hosted on Vercel + Neon Serverless Postgres for fast, always-ready interactive demos.*
 
@@ -86,8 +86,8 @@
 - `Python (stdlib)` · `iptables` · `ufw` · `netsh` · `GitHub Actions CI` · `MIT License`
 
 #### 3. [FinTech Multi-Currency Ledger](https://github.com/Drizzy-ul/fintech-multicurrency-ledger) — Production-Grade Double-Entry System
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://fintech-multicurrency-ledger.vercel.app)
-[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://fintech-multicurrency-ledger.vercel.app/docs)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://multicurrency-ledger.vercel.app)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://multicurrency-ledger.vercel.app/docs)
 [![CI Status](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger/blob/main/LICENSE)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?logo=fastapi&logoColor=white)](https://github.com/Drizzy-ul/fintech-multicurrency-ledger)
@@ -113,8 +113,8 @@
 - `Python` · `FastAPI` · `Paramiko` · `GeoIP` · `WebSockets` · `pytest`
 
 #### 5. [SecureAuth Backend API](https://github.com/Drizzy-ul/secure-auth-api) — Enterprise Auth & Authorization Engine
-[![Live Console](https://img.shields.io/badge/Live%20Console-Vercel-000000.svg?logo=vercel&logoColor=white)](https://secure-auth-api-wine.vercel.app)
-[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://secure-auth-api-wine.vercel.app/api/v1/docs)
+[![Live Console](https://img.shields.io/badge/Live%20Console-Vercel-000000.svg?logo=vercel&logoColor=white)](https://secureauth-iam.vercel.app)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg?logo=swagger&logoColor=black)](https://secureauth-iam.vercel.app/api/v1/docs)
 [![CI Status](https://github.com/Drizzy-ul/secure-auth-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Drizzy-ul/secure-auth-api/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Drizzy-ul/secure-auth-api/blob/main/LICENSE)
 [![OWASP](https://img.shields.io/badge/OWASP-Top%2010-orange.svg)](https://github.com/Drizzy-ul/secure-auth-api)
